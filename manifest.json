@@ -1,8 +1,8 @@
 {
   "name": "Snap Run",
   "short_name": "Snap Run",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/Snap-Run/",
+  "scope": "/Snap-Run/",
   "display": "standalone",
   "background_color": "#0E1115",
   "theme_color": "#0B5FFF",
